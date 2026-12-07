@@ -12,6 +12,6 @@ source:
   type: deb_repo
   layout: flat
   url: https://download.opensuse.org/repositories/home:/CZ-NIC:/datovka-latest/Debian_13
-  package_filter: [libdatovka0, libdatovka8, datovka]
+  package_filter: [libdatovka0, libdatovka8, libdatovka11, datovka]
   verify_gpg: true
   gpg_key: https://download.opensuse.org/repositories/home:/CZ-NIC:/datovka-latest/Debian_13/Release.key
